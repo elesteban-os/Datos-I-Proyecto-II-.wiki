@@ -1,1 +1,1 @@
-![](Diagrama de clases II.png)
+![](https://github.com/elesteban-os/Datos-I-Proyecto-II-/blob/9b11d794ee65140311419edebc365fbf5a833eba/Diagrama%20de%20clases%20II.png)
