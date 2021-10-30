@@ -32,3 +32,22 @@ Para este proyecto se desea utilizar los conceptos aprendidos en clase, como son
 - getData(): Metodo para obtener elemento del nodo
 - setNext(Node next): Metodo para asignar el siguiente nodo
 - getNext(): Metodo para obetener el siguiente nodo
+
+## Clase Client
+- Client(): Constructor que inicializa el cliente y hace instancias para la lectura y la escritura de sockets.
+- joinServer(): Método que ayuda a que la instancia de cliente se una al servidor.
+- startClient(): Método que inicia la instancia de cliente.
+- getID(): Método que retorna la identificación del cliente.
+
+## Clase Server
+- runServer(): Método que inicializa un servidor.
+- newClient(): Método que queda a la espera de nuevos clientes y los asigna en la lista de clientes conectados.
+- assignID(Socket socket): Método que asigna una identificación a un determinado socket.
+
+## Clase Reader
+- Reader(): Constructor que inicializa el lector de mensajes.
+- read(): Función que lee los mensajes.
+
+## Clase Sender
+- Sender(): Constructor que inicializa el envío de mensajes.
+- send(): Método que envía un mensaje.
