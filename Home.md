@@ -1,7 +1,7 @@
-# Descripcion del problema:
+# Descripcion del problema
 Para este proyecto se desea utilizar los conceptos aprendidos en clase, como son estructuras de datos, así como investigar y adquirir nuevos conceptos, para el desarrollo de una aplicación con una interfaz web que permita enviar expresiones matemáticas a un servidor, utilizando sockets, para que este calcule el resultado de la operación y lo devuelva al cliente que hizo la solicitud, además el servidor debe contar con un registro para que así, cualquier cliente pueda solicitar las expresiones que solicitó anteriormente.
 
-# Descripcion de los algoritmos:
+# Descripcion de los algoritmos
 ## Clase ExpressionTree
 - ExpressionTree(): Constructor que crea un arbol con root como null
 - createTree(String postfix): Metodo que llena el arbol con una expresion dada en notacion postfija
